@@ -1,51 +1,16 @@
 {
  "username": "Tracevikas",
- "generated": "2026-12-12",
- "total": 85,
- "current_streak": 1,
+ "generated": "2026-12-13",
+ "total": 86,
+ "current_streak": 2,
  "longest_streak": 25,
  "best_day": {
   "date": "2026-10-17",
   "level": 4,
   "count": 17
  },
- "active_days": 63,
+ "active_days": 64,
  "days": [
-  {
-   "date": "2025-12-07",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-08",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-09",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-10",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-11",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-12",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-13",
-   "level": 0,
-   "count": 0
-  },
   {
    "date": "2025-12-14",
    "level": 0,
@@ -1863,6 +1828,11 @@
   },
   {
    "date": "2026-12-12",
+   "level": 2,
+   "count": 1
+  },
+  {
+   "date": "2026-12-13",
    "level": 0,
    "count": 0
   }
